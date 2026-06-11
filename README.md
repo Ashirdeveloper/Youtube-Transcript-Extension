@@ -4,7 +4,7 @@ A simple Chrome/Edge extension that extracts and displays transcripts from YouTu
 
 ## Screenshot
 The extension generating the transcript of a video
-<img width="1102" height="597" alt="image" src="https://github.com/user-attachments/assets/a33ffaf7-fb9d-4386-878b-c4ae36409675" />
+<img width="426" height="570" alt="image" src="https://github.com/user-attachments/assets/c4c5d09f-d154-45aa-a65e-466b8cdd1405" />
 
 ## Features
 
