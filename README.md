@@ -3,8 +3,8 @@
 A simple Chrome/Edge extension that extracts and displays transcripts from YouTube video pages. Use the popup to refresh and copy available transcripts directly from the currently active YouTube video.
 
 ## Screenshot
-The extension generating the transcript of a video
-<img width="426" height="570" alt="image" src="https://github.com/user-attachments/assets/c4c5d09f-d154-45aa-a65e-466b8cdd1405" />
+
+<img width="426" height="570" alt="image" src="https://github.com/user-attachments/assets/11a39eba-d00d-4f5a-bdb8-2dabaf16f632" />
 
 ## Features
 
